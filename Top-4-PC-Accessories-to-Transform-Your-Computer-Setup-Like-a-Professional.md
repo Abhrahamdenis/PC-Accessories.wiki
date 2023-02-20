@@ -1,6 +1,6 @@
 If you are a gamer and you want to elevate your gaming setup like that of a professional player, then you require some cool accessories for that. To make your setup look attractive and have advanced features you need to step up your game and look for these accessories. A gaming monitor, headphone stand, mechanical keyboard, etc. are the most basic things that can completely transform your regular computer setup into a professional one. 
 
-**If you're looking to take your regular computer setup to the next level and give it a professional edge, here are the top six PC accessories you should consider: **
+**If you're looking to take your regular computer setup to the next level and give it a professional edge, here are the top six PC accessories you should consider:**
 
 **1. Mechanical Keyboard**
 
